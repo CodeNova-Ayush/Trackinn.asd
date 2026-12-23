@@ -1,0 +1,325 @@
+{
+  "generatedAt": "2026-12-23",
+  "totalQuestions": 495,
+  "totalPractice": 448,
+  "totalLearning": 47,
+  "totalTopics": 20,
+  "uniqueIds": 495,
+  "duplicateSourceIdsResolved": [
+    {
+      "sourceId": 1203,
+      "step": 4,
+      "topic": "Hashing",
+      "subtopic": "Theory",
+      "title": "Basic Hashing"
+    }
+  ],
+  "difficultyCounts": {
+    "Concept": 47,
+    "Easy": 123,
+    "Medium": 270,
+    "Hard": 55
+  },
+  "difficultySources": {
+    "learning-item": 47,
+    "tuf-tier": 120,
+    "gfg": 77,
+    "leetcode": 239,
+    "codolio": 12
+  },
+  "linkCoverage": {
+    "practiceLink": 495,
+    "leetcode": 291,
+    "gfg": 383,
+    "tuf": 495,
+    "articleLink": 289,
+    "videoLink": 371
+  },
+  "sources": {
+    "primaryStructure": "https://github.com/E-m-i-n-e-n-c-e/a2z-tracker (web/src/data/sheet.json)",
+    "difficultyCrossCheck": "https://github.com/geckguy/striver-a2z-sheet (site/data.json — MIT code, platform difficulties from LeetCode/GfG/Codolio)",
+    "sheetAttribution": "Striver's A2Z DSA Sheet by takeUforward (https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet)"
+  },
+  "topics": [
+    {
+      "topicNumber": 1,
+      "topic": "Beginner Problems",
+      "total": 83,
+      "practice": 60,
+      "learning": 23,
+      "subtopics": 12,
+      "difficultySplit": {
+        "Easy": 48,
+        "Medium": 12,
+        "Hard": 0,
+        "Concept": 23
+      }
+    },
+    {
+      "topicNumber": 2,
+      "topic": "Sorting",
+      "total": 7,
+      "practice": 7,
+      "learning": 0,
+      "subtopics": 1,
+      "difficultySplit": {
+        "Easy": 3,
+        "Medium": 4,
+        "Hard": 0,
+        "Concept": 0
+      }
+    },
+    {
+      "topicNumber": 3,
+      "topic": "Arrays",
+      "total": 32,
+      "practice": 32,
+      "learning": 0,
+      "subtopics": 4,
+      "difficultySplit": {
+        "Easy": 14,
+        "Medium": 17,
+        "Hard": 1,
+        "Concept": 0
+      }
+    },
+    {
+      "topicNumber": 4,
+      "topic": "Hashing",
+      "total": 6,
+      "practice": 5,
+      "learning": 1,
+      "subtopics": 2,
+      "difficultySplit": {
+        "Easy": 0,
+        "Medium": 5,
+        "Hard": 0,
+        "Concept": 1
+      }
+    },
+    {
+      "topicNumber": 5,
+      "topic": "Binary Search",
+      "total": 32,
+      "practice": 32,
+      "learning": 0,
+      "subtopics": 5,
+      "difficultySplit": {
+        "Easy": 6,
+        "Medium": 21,
+        "Hard": 5,
+        "Concept": 0
+      }
+    },
+    {
+      "topicNumber": 6,
+      "topic": "Strings (Basic and Medium)",
+      "total": 7,
+      "practice": 6,
+      "learning": 1,
+      "subtopics": 3,
+      "difficultySplit": {
+        "Easy": 1,
+        "Medium": 5,
+        "Hard": 0,
+        "Concept": 1
+      }
+    },
+    {
+      "topicNumber": 7,
+      "topic": "Recursion",
+      "total": 22,
+      "practice": 21,
+      "learning": 1,
+      "subtopics": 5,
+      "difficultySplit": {
+        "Easy": 0,
+        "Medium": 18,
+        "Hard": 3,
+        "Concept": 1
+      }
+    },
+    {
+      "topicNumber": 8,
+      "topic": "Linked-List",
+      "total": 49,
+      "practice": 43,
+      "learning": 6,
+      "subtopics": 6,
+      "difficultySplit": {
+        "Easy": 13,
+        "Medium": 29,
+        "Hard": 1,
+        "Concept": 6
+      }
+    },
+    {
+      "topicNumber": 9,
+      "topic": "Bit Manipulation",
+      "total": 14,
+      "practice": 12,
+      "learning": 2,
+      "subtopics": 3,
+      "difficultySplit": {
+        "Easy": 8,
+        "Medium": 3,
+        "Hard": 1,
+        "Concept": 2
+      }
+    },
+    {
+      "topicNumber": 10,
+      "topic": "Greedy Algorithms",
+      "total": 14,
+      "practice": 14,
+      "learning": 0,
+      "subtopics": 3,
+      "difficultySplit": {
+        "Easy": 3,
+        "Medium": 10,
+        "Hard": 1,
+        "Concept": 0
+      }
+    },
+    {
+      "topicNumber": 11,
+      "topic": "Sliding Window / 2 Pointer",
+      "total": 13,
+      "practice": 12,
+      "learning": 1,
+      "subtopics": 4,
+      "difficultySplit": {
+        "Easy": 0,
+        "Medium": 9,
+        "Hard": 3,
+        "Concept": 1
+      }
+    },
+    {
+      "topicNumber": 12,
+      "topic": "Stack / Queues",
+      "total": 31,
+      "practice": 30,
+      "learning": 1,
+      "subtopics": 4,
+      "difficultySplit": {
+        "Easy": 6,
+        "Medium": 19,
+        "Hard": 5,
+        "Concept": 1
+      }
+    },
+    {
+      "topicNumber": 13,
+      "topic": "Binary Trees",
+      "total": 32,
+      "practice": 31,
+      "learning": 1,
+      "subtopics": 5,
+      "difficultySplit": {
+        "Easy": 10,
+        "Medium": 17,
+        "Hard": 4,
+        "Concept": 1
+      }
+    },
+    {
+      "topicNumber": 14,
+      "topic": "Binary Search Trees",
+      "total": 15,
+      "practice": 13,
+      "learning": 2,
+      "subtopics": 3,
+      "difficultySplit": {
+        "Easy": 2,
+        "Medium": 10,
+        "Hard": 1,
+        "Concept": 2
+      }
+    },
+    {
+      "topicNumber": 15,
+      "topic": "Heaps",
+      "total": 20,
+      "practice": 18,
+      "learning": 2,
+      "subtopics": 2,
+      "difficultySplit": {
+        "Easy": 4,
+        "Medium": 11,
+        "Hard": 3,
+        "Concept": 2
+      }
+    },
+    {
+      "topicNumber": 16,
+      "topic": "Graphs",
+      "total": 46,
+      "practice": 44,
+      "learning": 2,
+      "subtopics": 8,
+      "difficultySplit": {
+        "Easy": 1,
+        "Medium": 34,
+        "Hard": 9,
+        "Concept": 2
+      }
+    },
+    {
+      "topicNumber": 17,
+      "topic": "Dynamic Programming",
+      "total": 53,
+      "practice": 51,
+      "learning": 2,
+      "subtopics": 9,
+      "difficultySplit": {
+        "Easy": 2,
+        "Medium": 34,
+        "Hard": 15,
+        "Concept": 2
+      }
+    },
+    {
+      "topicNumber": 18,
+      "topic": "Tries",
+      "total": 7,
+      "practice": 6,
+      "learning": 1,
+      "subtopics": 2,
+      "difficultySplit": {
+        "Easy": 0,
+        "Medium": 5,
+        "Hard": 1,
+        "Concept": 1
+      }
+    },
+    {
+      "topicNumber": 19,
+      "topic": "Strings (Advanced Algo)",
+      "total": 9,
+      "practice": 8,
+      "learning": 1,
+      "subtopics": 2,
+      "difficultySplit": {
+        "Easy": 2,
+        "Medium": 4,
+        "Hard": 2,
+        "Concept": 1
+      }
+    },
+    {
+      "topicNumber": 20,
+      "topic": "Maths",
+      "total": 3,
+      "practice": 3,
+      "learning": 0,
+      "subtopics": 1,
+      "difficultySplit": {
+        "Easy": 0,
+        "Medium": 3,
+        "Hard": 0,
+        "Concept": 0
+      }
+    }
+  ]
+}

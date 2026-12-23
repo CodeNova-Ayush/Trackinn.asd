@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+web/dist/
+pdf/node_modules/
+
+# OS & editor files
+.DS_Store
+*.log
+*.local
+
+# Python cache
+__pycache__/
+*.pyc
