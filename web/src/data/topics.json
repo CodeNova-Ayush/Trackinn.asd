@@ -1,0 +1,442 @@
+{
+  "1": {
+    "topicNumber": 1,
+    "shortTitle": "Beginner Problems",
+    "accent": "#3B5B7A",
+    "intro": "Build dependable fluency with control flow, loops, basic arithmetic, memory intuition, and recursion before tackling interview-scale data structures. Treat every pattern and math exercise as a chance to trace indices and edge cases cleanly by hand.",
+    "prerequisites": [
+      "Comfort running code locally in one language (C++, Java, or Python)",
+      "Basic variables, conditionals, loops, and functions"
+    ],
+    "patterns": [
+      "Nested-loop symmetry and row-column formula mapping",
+      "Digit extraction with modulo and integer division",
+      "Frequency counting with fixed arrays or hash maps",
+      "Base case plus smaller subproblem in recursion"
+    ],
+    "subtopicNotes": {
+      "Fundamentals of Programming": "Mental models for syntax, memory, execution flow, and clean problem solving.",
+      "Language Basics": "Core input/output, data types, branching, and loop constructs.",
+      "Logic Building (Patterns)": "Warm-up exercises that translate visual shapes into loop bounds.",
+      "Patterns": "Twenty-two row-and-column drills to make nested loops effortless.",
+      "Time Complexity": "Asymptotic growth, worst-case analysis, and reading constraints quickly.",
+      "Standard Libraries & Collections": "Built-in containers, iterators, and helpers that keep code concise.",
+      "Concept Basics": "Short primers on mathematics, hashing, strings, and recursion.",
+      "Basic Maths": "Digit manipulation, divisors, GCD, and primality checks.",
+      "Basic Arrays": "Single-pass traversal, reversal, and simple order checks.",
+      "Basic Hashing": "Counting occurrences and identifying frequent or unique elements.",
+      "Basic Strings": "Character indexing, palindromes, sorting, and prefix matching.",
+      "Basic Recursion": "Base cases, accumulator flow, and simple branching calls."
+    }
+  },
+  "2": {
+    "topicNumber": 2,
+    "shortTitle": "Sorting",
+    "accent": "#4A6B6A",
+    "intro": "Sorting organizes chaos into structure and unlocks binary search, two-pointer scans, and greedy choices. Focus on the invariant each algorithm maintains after every pass, plus its stability and memory trade-offs.",
+    "prerequisites": [
+      "Loops, swapping, and array indexing",
+      "Basic recursive divide-and-conquer intuition"
+    ],
+    "patterns": [
+      "Quadratic in-place selection, bubble, and insertion invariants",
+      "Divide, sort halves, and linear-time merge",
+      "Partitioning around a pivot in Quick Sort"
+    ],
+    "subtopicNotes": {
+      "Algorithms": "Classic comparison sorts from quadratic baselines to divide-and-conquer."
+    }
+  },
+  "3": {
+    "topicNumber": 3,
+    "shortTitle": "Arrays",
+    "accent": "#2F5D62",
+    "intro": "Arrays underpin nearly every interview round because contiguous memory enables constant-time indexing and sharp cache-friendly scans. Master prefix thinking, two-pointer compaction, and state tracking so brute force naturally evolves into linear time.",
+    "prerequisites": [
+      "Basic traversal, sorting, and hash map lookups",
+      "Comfort reasoning about subarray bounds [l, r]"
+    ],
+    "patterns": [
+      "Two-pointer read/write compaction and rotation by reversal",
+      "Prefix sums paired with hash maps for target subarrays",
+      "Kadane's running optimum and Boyer-Moore voting",
+      "Three-way partitioning (Dutch National Flag) and k-sum deduplication"
+    ],
+    "subtopicNotes": {
+      "Fundamentals": "Linear scans, rotations, duplicate handling, and consecutive-run tracking.",
+      "Logic Building": "In-place compaction, set operations, and finding missing elements.",
+      "FAQs(Medium)": "Core interview staples: prefix sums, Kadane, voting, permutations, and matrices.",
+      "FAQs(Hard)": "Inversion counts, reverse pairs, subarray XORs, and max-product tracking."
+    }
+  },
+  "4": {
+    "topicNumber": 4,
+    "shortTitle": "Hashing",
+    "accent": "#5E548E",
+    "intro": "Hashing trades modest extra space to turn repeated linear scans into average constant-time lookups. Learn what to store as the key—counts, first indices, or canonical states—so complex subarray and sequence constraints collapse into one pass.",
+    "prerequisites": [
+      "Array traversal and prefix sums",
+      "Basic familiarity with map/set containers"
+    ],
+    "patterns": [
+      "Storing earliest index for longest valid subarray",
+      "Counting prefix frequency for exact-sum or exact-XOR queries",
+      "Sequence expansion strictly from start elements (x - 1 absent)"
+    ],
+    "subtopicNotes": {
+      "Theory": "Core hash-table intuition, collisions, and amortized O(1) lookup.",
+      "FAQs": "Classic sequence and subarray-sum patterns powered by hash maps and sets."
+    }
+  },
+  "5": {
+    "topicNumber": 5,
+    "shortTitle": "Binary Search",
+    "accent": "#3D5A80",
+    "intro": "Binary search applies far beyond sorted arrays: whenever a yes/no predicate flips from false to true once, you can halve the search space. Practice keeping loop invariants airtight so termination and boundary indices are always certain.",
+    "prerequisites": [
+      "Sorted arrays and careful midpoint arithmetic (low + (high - low) / 2)",
+      "Ability to write a monotonic feasibility helper"
+    ],
+    "patterns": [
+      "Lower/upper bound templates for insertion and range counts",
+      "Identifying the sorted half in rotated or peak arrays",
+      "Binary search on the answer space using an O(n) check function",
+      "Flattening or staircase-searching sorted 2D matrices"
+    ],
+    "subtopicNotes": {
+      "Fundamentals": "Exact lookup plus lower and upper bound building blocks.",
+      "Logic Building": "Ranges, rotated arrays, duplicates, and single-element search.",
+      "On answers": "Optimizing thresholds by testing monotonicity over a numeric range.",
+      "FAQs": "Allocation, spacing, median-of-two-sorted-arrays, and peak problems.",
+      "2D Arrays": "Row-wise binary search, staircase search, and matrix medians."
+    }
+  },
+  "6": {
+    "topicNumber": 6,
+    "shortTitle": "Strings (Basic & Medium)",
+    "accent": "#7F5539",
+    "intro": "String questions reward disciplined character accounting, clean boundary checks, and knowing when immutable strings make repeated concatenation quadratic. Use frequency arrays, counters, and careful parsing to keep solutions crisp.",
+    "prerequisites": [
+      "Character encoding (ASCII/Unicode) and string slicing",
+      "Basic hashing and two-pointer palindrome checks"
+    ],
+    "patterns": [
+      "Balance counters for nested parentheses",
+      "Frequency-bucket sorting and integer overflow guards during parsing",
+      "Center expansion for palindromic substrings"
+    ],
+    "subtopicNotes": {
+      "Parentheses": "Tracking nesting depth to strip outer wrappers or measure balance.",
+      "String Conversions": "Parsing integers safely and decoding numeral notation.",
+      "Substring Problems": "Frequency sorting, palindrome expansion, and beauty aggregation."
+    }
+  },
+  "7": {
+    "topicNumber": 7,
+    "shortTitle": "Recursion",
+    "accent": "#6D597A",
+    "intro": "Recursion models branching decisions cleanly by capturing state in parameters and undoing choices on return. Learn to draw the recursion tree before coding, then prune duplicates and impossible branches early.",
+    "prerequisites": [
+      "Call stack intuition and basic recursive base cases",
+      "Array copying vs. in-place push/pop backtracking"
+    ],
+    "patterns": [
+      "Pick / not-pick subsequence exploration",
+      "Sorting first to skip duplicate choices at the same tree depth",
+      "Constraint tracking arrays for N-Queens and Sudoku backtracking",
+      "Binary exponentiation by squaring"
+    ],
+    "subtopicNotes": {
+      "Implementation Problems": "Power calculation, parenthesis generation, and power sets.",
+      "Subsequence Pattern Problems": "Pick/skip templates for counting and checking target sums.",
+      "FAQs (Medium)": "Combination sums and subset generation with duplicate handling.",
+      "Hard": "Digit-to-letter combinatorial expansion using backtracking.",
+      "FAQs (Hard)": "Palindrome partitioning, grid paths, N-Queens, Sudoku, and graph coloring."
+    }
+  },
+  "8": {
+    "topicNumber": 8,
+    "shortTitle": "Linked-List",
+    "accent": "#3A6B7C",
+    "intro": "Linked lists test pointer discipline: every reassignment changes reachability immediately. Draw small three-node diagrams, reach for dummy heads to eliminate edge cases, and trust slow/fast pointers for midpoints and cycles.",
+    "prerequisites": [
+      "Node references/pointers and heap allocation",
+      "Basic traversal and recursion comfort"
+    ],
+    "patterns": [
+      "Sentinel (dummy) head for unified insert and delete logic",
+      "Three-pointer iterative reversal (prev, curr, next)",
+      "Floyd's slow/fast runners for midpoints, cycles, and entry nodes",
+      "Merging sorted lists and cloning with interleaved nodes"
+    ],
+    "subtopicNotes": {
+      "Fundamentals (Single LL)": "Insertion, deletion, and core node manipulation for singly linked lists.",
+      "Fundamentals (Doubly LL)": "Bidirectional node updates keeping prev and next pointers consistent.",
+      "Logic Building": "Digit addition, parity grouping, sorting colors, and kth-from-end.",
+      "FAQs (Medium)": "Midpoints, palindromes, intersections, cycle detection, and loops.",
+      "FAQs (Hard)": "Group reversal, rotation, flattening, random-pointer cloning, and sorting.",
+      "FAQS (DLL)": "In-place deletion, pair-sum two pointers, and deduplication on DLLs."
+    }
+  },
+  "9": {
+    "topicNumber": 9,
+    "shortTitle": "Bit Manipulation",
+    "accent": "#4F5D75",
+    "intro": "Bit operations turn compact integer flags into fast, constant-space logic. A small vocabulary of identities—XOR cancellation, clearing the lowest set bit, and masking subsets—unlocks elegant solutions that avoid extra memory.",
+    "prerequisites": [
+      "Binary representation and two's complement signed integers",
+      "Comfort with &, |, ^, ~, <<, and >>"
+    ],
+    "patterns": [
+      "x ^ x = 0 and x ^ 0 = x for canceling paired elements",
+      "n & (n - 1) to clear the rightmost set bit",
+      "Bitmask enumeration across 2^n subsets",
+      "Dividing elements by the lowest differing bit for two unique numbers"
+    ],
+    "subtopicNotes": {
+      "Theory": "Essential bit representation, shifts, masks, and two's complement rules.",
+      "Bit Fundamentals": "Setting, clearing, toggling, counting bits, and power-of-two checks.",
+      "Problems": "XOR cancellation, single-number variants, division, and subset masks."
+    }
+  },
+  "10": {
+    "topicNumber": 10,
+    "shortTitle": "Greedy Algorithms",
+    "accent": "#4D7048",
+    "intro": "Greedy algorithms commit to the locally best step without backtracking, so correctness matters more than code length. Before coding, try to construct a small counterexample; if the exchange argument holds, sorting usually reveals the solution.",
+    "prerequisites": [
+      "Sorting with custom comparators",
+      "Basic array scans and interval representation"
+    ],
+    "patterns": [
+      "Sort by end time to maximize non-overlapping intervals",
+      "Sort start/end events for sweep-line platform counting",
+      "Track reachable frontier for jump and range problems",
+      "Two-pass left-to-right and right-to-left enforcement (Candy)"
+    ],
+    "subtopicNotes": {
+      "Easy": "Direct assignment, lemonade change, reachability, and basic scheduling.",
+      "Scheduling and Interval Problems": "Meeting rooms, interval merges, insertions, platforms, and jobs.",
+      "Hard": "Valid wildcard parenthesis ranges and two-pass neighbor constraints."
+    }
+  },
+  "11": {
+    "topicNumber": 11,
+    "shortTitle": "Sliding Window / 2 Pointer",
+    "accent": "#3F706D",
+    "intro": "Sliding windows eliminate redundant inner loops by reusing work across overlapping contiguous segments. Once you distinguish fixed windows, variable expand/shrink windows, and the atMost(k) - atMost(k - 1) identity, this family feels effortless.",
+    "prerequisites": [
+      "Arrays, strings, and hash map / frequency-array counting",
+      "Clear understanding of contiguous subarray/substring constraints"
+    ],
+    "patterns": [
+      "Fixed-width window with add-right and remove-left",
+      "Variable window expanding right and shrinking left while invalid",
+      "Keeping non-shrinking max window length when only the max matters",
+      "exact(k) = atMost(k) - atMost(k - 1) for counting problems"
+    ],
+    "subtopicNotes": {
+      "Pattern and Template": "Unified mental model and loop skeleton for window problems.",
+      "Constant Window": "Fixed-size boundary shifting without recomputing interior sums.",
+      "Longest and Smallest Window Problems": "Variable-length optimization over unique, replacement, and cover constraints.",
+      "Counting Subarrays / Substrings Problems": "Exact counts via at-most decomposition and last-seen indices."
+    }
+  },
+  "12": {
+    "topicNumber": 12,
+    "shortTitle": "Stack / Queues",
+    "accent": "#5C677D",
+    "intro": "Stacks and queues discipline the order in which pending work is resolved. Beyond implementing them cleanly, monotonic stacks are a superpower for finding nearest greater or smaller boundaries in strict linear time.",
+    "prerequisites": [
+      "Arrays, linked lists, and basic class/struct design",
+      "Basic expression evaluation familiarity"
+    ],
+    "patterns": [
+      "Stack-based delimiter matching and expression conversion",
+      "Monotonic increasing/decreasing stack storing indices",
+      "Contribution technique: count subarrays where element is min/max",
+      "Deque-based sliding window extremum and hash + DLL caches (LRU/LFU)"
+    ],
+    "subtopicNotes": {
+      "Implementation": "Building stacks, queues, deques, and adapter structures cleanly.",
+      "Prefix, Infix and Postfix Conversions": "Operator precedence rules across all three algebraic notations.",
+      "Monotonic Stack": "Nearest boundaries, rainwater, collisions, and subarray contributions.",
+      "FAQs": "Histograms, sliding maximums, stock spans, celebrity, and LRU/LFU caches."
+    }
+  },
+  "13": {
+    "topicNumber": 13,
+    "shortTitle": "Binary Trees",
+    "accent": "#3B6E5C",
+    "intro": "Binary trees combine structural recursion with level-wise breadth-first thinking. Most problems collapse cleanly once you decide what each recursive call returns upward to its parent versus what global invariant it updates along the way.",
+    "prerequisites": [
+      "Recursion, stacks, and queues",
+      "Understanding preorder, inorder, postorder, and level-order visits"
+    ],
+    "patterns": [
+      "DFS returning height/state while updating diameter or max path sum",
+      "BFS queues carrying level size or horizontal column coordinate",
+      "Lowest common ancestor via left/right signal propagation",
+      "Morris traversal using temporary thread links for O(1) space"
+    ],
+    "subtopicNotes": {
+      "Theory/Traversals": "Recursive, iterative, and level-order traversals across all visit orders.",
+      "Medium Problems": "Height, balance, diameter, max path sum, and symmetry checks.",
+      "FAQs": "Views, boundary walks, LCA, distances, burning time, and width.",
+      "Construction Problems": "Rebuilding trees uniquely from traversal pairs and serialization.",
+      "Traversal in Constant Space": "Morris inorder and preorder using temporary threaded pointers."
+    }
+  },
+  "14": {
+    "topicNumber": 14,
+    "shortTitle": "Binary Search Trees",
+    "accent": "#4B6E4A",
+    "intro": "A Binary Search Tree adds a strict ordering invariant—left < node < right—that turns many tree searches into root-to-leaf O(h) paths and guarantees a sorted inorder sequence. Always ask how that ordering lets you discard an entire subtree.",
+    "prerequisites": [
+      "Binary tree traversals and recursion",
+      "Binary search reasoning on sorted sequences"
+    ],
+    "patterns": [
+      "Guided O(h) descent for search, floor, ceil, insert, and delete",
+      "Passing (min, max) value bounds down to validate BST structure",
+      "Inorder traversal for k-th element, predecessor, successor, and recovery",
+      "Controlled stack iterator for two-sum and space-efficient traversal"
+    ],
+    "subtopicNotes": {
+      "Theory and Basics": "Core ordering property, fast search, and floor/ceil lookups.",
+      "Medium": "Insert, delete, k-th queries, validation, LCA, and construction.",
+      "FAQs": "BST iterators, two-sum, recovering swapped nodes, and largest BST."
+    }
+  },
+  "15": {
+    "topicNumber": 15,
+    "shortTitle": "Heaps",
+    "accent": "#7A5C3E",
+    "intro": "Heaps maintain fast access to the smallest or largest element in dynamic streams. Whenever a question asks for the top-k, running median, or repeatedly merging minimums, a priority queue is usually the cleanest tool.",
+    "prerequisites": [
+      "Complete binary tree array indexing (2i+1, 2i+2)",
+      "Familiarity with comparator direction in your language's heap"
+    ],
+    "patterns": [
+      "Size-k min-heap to retain the k largest items in O(n log k)",
+      "Two-heap balancing (max-heap lower, min-heap upper) for medians",
+      "Multi-way merge pushing (value, listIdx, elemIdx) into a min-heap",
+      "Floyd bottom-up heapify in O(n)"
+    ],
+    "subtopicNotes": {
+      "Theory and Implementation": "Heap array layout, sift-up/down, heapify, validation, and Heap Sort.",
+      "FAQs": "Top-k queries, k-way merges, frequency ranking, and stream medians."
+    }
+  },
+  "16": {
+    "topicNumber": 16,
+    "shortTitle": "Graphs",
+    "accent": "#34566B",
+    "intro": "Graphs generalize trees by allowing cycles, multiple components, directions, and edge weights. Every strong graph solution starts with choosing the right representation, tracking visited states carefully, and matching the shortest-path or connectivity tool to edge weights.",
+    "prerequisites": [
+      "Queues, stacks, recursion, and adjacency list representation",
+      "Priority queues (heaps) for weighted shortest paths"
+    ],
+    "patterns": [
+      "Multi-source BFS for unweighted shortest distance and simultaneous spread",
+      "Cycle detection: parent tracking (undirected) vs. path-state colors (directed)",
+      "Kahn's in-degree BFS for topological ordering and dependency cycles",
+      "Dijkstra (non-negative), Bellman-Ford (negative), Floyd-Warshall (all-pairs)",
+      "Disjoint Set Union (path compression + union by rank/size) for MST & components"
+    ],
+    "subtopicNotes": {
+      "Theory and traversals": "Adjacency representations, components, and BFS/DFS foundations.",
+      "Traversal Problems": "Grid flood fills, islands, multi-source BFS, and boundary escapes.",
+      "Cycles": "Undirected, directed, and bipartite checks via BFS/DFS coloring.",
+      "Hard Problems": "Topological sorting, schedules, alien order, and word-ladder searches.",
+      "Shortest Path Algorithms": "Unweighted BFS, DAG relaxations, Dijkstra, Bellman-Ford, and Floyd-Warshall.",
+      "Minimum Spanning Tree": "Kruskal, Prim, and Disjoint Set Union mechanics.",
+      "Hard Problems II": "Dynamic connectivity, island merging, stone removal, and account merging.",
+      "Additional Algorithms": "Strongly connected components (Kosaraju), bridges, and articulation points."
+    }
+  },
+  "17": {
+    "topicNumber": 17,
+    "shortTitle": "Dynamic Programming",
+    "accent": "#6E4B62",
+    "intro": "Dynamic programming turns exponential overlapping recursion into systematic table filling. Always follow the same disciplined progression: define the state in plain English, write the recurrence and base cases, memoize top-down, tabulate bottom-up, and space-optimize last.",
+    "prerequisites": [
+      "Solid recursion and backtracking fluency",
+      "Comfort indexing 1D/2D arrays and reading constraints"
+    ],
+    "patterns": [
+      "1D linear transitions (climb, house robber, frog jump)",
+      "Grid paths and multi-agent coordinate states",
+      "Pick/not-pick knapsack, bounded vs. unbounded coin transitions",
+      "Two-index prefix matching for LCS, edit distance, and palindromes",
+      "Partition / interval DP (MCM) looping by length or split point"
+    ],
+    "subtopicNotes": {
+      "Introduction": "Overlapping subproblems, optimal substructure, memoization, and tabulation.",
+      "1D DP": "Single-index recurrence patterns and constant-space rolling variables.",
+      "2D DP": "Adding a previous-action dimension when consecutive choices interact.",
+      "DP on grids": "Unique paths, falling sums, triangles, and dual-walker state design.",
+      "DP on stocks": "State machines tracking day, holding status, cooldown, and transaction cap.",
+      "DP on subsequences": "Subset sums, partitions, 0/1 knapsack, and unbounded coin problems.",
+      "LIS": "Quadratic DP, patience-sorting binary search, and chain/bitonic extensions.",
+      "DP on strings": "LCS, supersequences, distinct subsequences, edit distance, and wildcards.",
+      "MCM DP": "Interval partitioning for matrix chains, bursts, sticks, and cuts."
+    }
+  },
+  "18": {
+    "topicNumber": 18,
+    "shortTitle": "Tries",
+    "accent": "#4A6375",
+    "intro": "Tries organize strings—or fixed-width bit vectors—by shared prefix so lookups scale with word length rather than dictionary size. Once the node template is muscle memory, both autocomplete and maximum-XOR problems become remarkably concise.",
+    "prerequisites": [
+      "Trees, pointers/references, and basic character indexing",
+      "Bit manipulation basics for binary XOR tries"
+    ],
+    "patterns": [
+      "Prefix tree storing child pointers plus end/prefix counts",
+      "Bit-trie greedy traversal picking opposite bit from MSB to LSB",
+      "Offline query sorting to insert elements <= limit before querying"
+    ],
+    "subtopicNotes": {
+      "Theory": "Building insert, search, prefix checks, and counted delete operations.",
+      "Problems": "Complete strings, distinct substrings, and maximum-XOR trie queries."
+    }
+  },
+  "19": {
+    "topicNumber": 19,
+    "shortTitle": "Strings (Advanced Algo)",
+    "accent": "#784F41",
+    "intro": "Advanced string algorithms prevent quadratic re-scanning during pattern matching and palindrome queries. Focus on the reuse insight behind each structure—failure links in KMP, prefix-box bounds in Z, and mirror symmetry in rolling hashes or palindrome spans.",
+    "prerequisites": [
+      "Core string manipulation and modular arithmetic",
+      "Comfort tracing array indices carefully"
+    ],
+    "patterns": [
+      "Longest Prefix-Suffix (LPS) table for linear-time KMP matching",
+      "Z-array tracking rightmost matched [l, r] interval",
+      "Rolling polynomial hash (Rabin-Karp) with collision verification",
+      "Balancing counters for minimal bracket reversals"
+    ],
+    "subtopicNotes": {
+      "Medium Problems": "Bracket reversal counts, count-and-say, and run-length/look-say edits.",
+      "Advanced Problems (Less asked)": "Rabin-Karp, Z-function, KMP/LPS, shortest palindrome, and longest happy prefix."
+    }
+  },
+  "20": {
+    "topicNumber": 20,
+    "shortTitle": "Maths",
+    "accent": "#475569",
+    "intro": "Prime sieves replace repeated trial division with fast bulk precomputation. When you receive many range queries over large bounds, combine a sieve with prefix sums—or a segmented sieve—to stay comfortably inside time limits.",
+    "prerequisites": [
+      "Basic divisibility, prime checking up to sqrt(n), and prefix sums"
+    ],
+    "patterns": [
+      "Sieve of Eratosthenes marking multiples starting from p * p",
+      "Smallest prime factor (SPF) array for fast repeated factorization",
+      "Prefix sums over prime flags to answer [L, R] queries in O(1)"
+    ],
+    "subtopicNotes": {
+      "Sieve of Eratosthenes": "Bulk prime generation, SPF factorization, and prefix range queries."
+    }
+  }
+}

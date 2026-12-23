@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+:root {
+  --bg: #f4f7f3; /* Soft celadon cream canvas */
+  --bg-subtle: #e9f0e7; /* Pale sage clay surface */
+  --surface: #fcfdfb; /* Warm chalk ivory card */
+  --ink: #1b241e; /* Deep pine graphite */
+  --ink-2: #4d5b51; /* Calm moss slate */
+  --ink-3: #7d8c81; /* Quiet lichen mist */
+  --line: #dce5da; /* Soft clay hairline */
+  --line-strong: #c6d4c3; /* Hover sage border */
+  --brand: #2f7d5b; /* Matte eucalyptus clay green */
+  --brand-soft: #e6f3eb; /* Dewy mint clay wash */
+  --brand-hover: #256649; /* Deeper botanical green */
+  --brand-line: #b4d5c3; /* Delicate fern underline */
+  --shadow-card:
+    0 1px 2px rgba(27, 48, 34, 0.035),
+    0 8px 24px -12px rgba(38, 72, 50, 0.085);
+  --shadow-float:
+    0 18px 44px -14px rgba(27, 48, 34, 0.18),
+    0 2px 8px rgba(27, 48, 34, 0.05);
+}
+
+@layer base {
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    scroll-behavior: smooth;
+    background-color: var(--bg);
+    color: var(--ink);
+  }
+
+  body {
+    background-color: var(--bg);
+    background-image:
+      radial-gradient(62rem 30rem at 8% -6%, rgba(47, 125, 91, 0.085), transparent 64%),
+      radial-gradient(50rem 28rem at 92% -4%, rgba(114, 178, 138, 0.095), transparent 60%);
+    background-repeat: no-repeat;
+    color: var(--ink);
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background: var(--surface);
+  border: 0.75px solid var(--line);
+  box-shadow: var(--shadow-card);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
